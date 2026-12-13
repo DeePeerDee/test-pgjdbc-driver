@@ -1,4 +1,5 @@
 .idea/
-lib/*
+lib/**
+!lib/
 !lib/requirements.txt
 target/
